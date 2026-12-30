@@ -1,5 +1,13 @@
 # HANDOFF: Sei un drago
 
+## Pubblicazione dal fork giusencas3/sei-un-drago
+
+Il fork ha il ramo gh-pages con i file statici della versione 4 in 2D, le licenze e .nojekyll. Il ramo non comprende le modifiche in prova nelle richieste #1 e #2. Il 30 dicembre 2026 la pubblicazione [52839682038](https://github.com/giusencas3/sei-un-drago/actions/runs/52839682038) è partita automaticamente, ma al controllo era ancora in coda e il [sito](https://giusencas3.github.io/sei-un-drago/) dava 404. Controllare l'esito prima di avviare altre pubblicazioni.
+
+Verificati localmente i 65 file del gioco confrontando gli identificativi Git. Chrome ha caricato la home senza errori a 360×640 e 390×844. Quando il sito risponde, verificare js/version.js, la creazione della lobby e la partita su telefoni reali. Per le prove più recenti delle richieste #1 e #2 vedere i rispettivi HANDOFF nei rami fix/tocchi-2d e fix/recupero-3d del progetto originale. La rete simulata non conferma la raggiungibilità dei broker pubblici.
+
+## Consegne originali
+
 Aggiornato il 30 dicembre 2026, ore 20:50 circa.
 
 Se la persona dice **"continua"**, riprendi dai "Prossimi passi" qui sotto, dal primo non ancora fatto.
